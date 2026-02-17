@@ -1,0 +1,13 @@
+## .npmignore — keep the published package lean
+src/
+scripts/
+.github/
+.git/
+.gitignore
+tsconfig.json
+tsup.config.ts
+CONTRIBUTING.md
+*.tgz
+coverage/
+.db/
+.env

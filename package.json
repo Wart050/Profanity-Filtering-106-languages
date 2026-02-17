@@ -1,0 +1,65 @@
+{
+  "name": "profanity-filter-106",
+  "version": "1.0.0",
+  "description": "Super fast profanity filter supporting 107 languages with zero runtime dependencies. Set-based O(1) lookups. Check, censor, and customize profanity word lists.",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "seed": "node scripts/seed-wordlists.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "profanity",
+    "filter",
+    "censor",
+    "bad-words",
+    "swear",
+    "multilingual",
+    "moderation",
+    "content-filter",
+    "107-languages",
+    "i18n"
+  ],
+  "author": "Wart050",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wart050/Profanity-Filtering-106-languages.git"
+  },
+  "homepage": "https://github.com/Wart050/Profanity-Filtering-106-languages#readme",
+  "bugs": {
+    "url": "https://github.com/Wart050/Profanity-Filtering-106-languages/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Wart050"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
