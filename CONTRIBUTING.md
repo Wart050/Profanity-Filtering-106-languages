@@ -1,4 +1,4 @@
-# Contributing to profanity-filter-106
+# Contributing to profanity-filter-107
 
 Thank you for your interest in contributing! This project supports 107 languages and community contributions to improve word lists are very welcome.
 
